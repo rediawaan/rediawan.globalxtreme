@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Konsultasi dan pengajuan pemasangan internet GlobalXtreme untuk rumah, usaha, dan bisnis." name="description"/>
+<meta content="#111111" name="theme-color"/>
+<title>GlobalXtreme | Internet Rumah &amp; Bisnis</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link crossorigin="" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script crossorigin="" defer="" src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer="" src="script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Lewati ke konten</a>
+<header class="site-header" id="top">
+<div class="container header-inner">
+<a aria-label="Beranda GlobalXtreme" class="brand" href="#beranda">
+<span class="brand-name">Global<span>Xtreme</span></span>
+<small>Sales Representative</small>
+</a>
+<nav aria-label="Navigasi utama" class="main-nav" id="main-nav">
+<a href="#tentang">Tentang</a>
+<a href="#paket">Paket</a>
+<a href="#perbandingan">Perbandingan</a>
+<a href="#promo">Promo</a>
+<a href="#daftar">Daftar</a>
+</nav>
+<div class="header-actions">
+<div aria-label="Pilih bahasa" class="language-switcher" role="group">
+<button aria-pressed="true" class="language-button is-active" data-language="id" type="button">ID</button>
+<span aria-hidden="true">/</span>
+<button aria-pressed="false" class="language-button" data-language="en" type="button">EN</button>
+</div>
+<a class="button button-small header-whatsapp js-whatsapp" href="#" rel="noopener" target="_blank">Chat WhatsApp</a>
+</div>
+<button aria-controls="main-nav" aria-expanded="false" class="menu-button" type="button">
+<span></span><span></span><span></span>
+<b class="sr-only">Buka menu</b>
+</button>
+</div>
+</header>
+<main id="main">
+<section class="hero" id="beranda">
+<div aria-hidden="true" class="hero-slides"><div class="hero-slide is-active" data-hero-slide="1" style="background-image: url('assets/hero-slide-1.webp');"></div><div class="hero-slide" data-hero-slide="2" style="background-image: url('assets/hero-slide-2.webp');"></div><div class="hero-slide" data-hero-slide="3" style="background-image: url('assets/hero-slide-3.webp');"></div><div class="hero-slide" data-hero-slide="4" style="background-image: url('assets/hero-slide-4.webp');"></div></div><div aria-hidden="true" class="hero-overlay"></div>
+<div class="container hero-inner">
+<div class="hero-content">
+<span class="hero-label">Internet rumah &amp; bisnis</span>
+<h1>WiFi Cepat dan Stabil untuk Rumah &amp; Bisnis</h1>
+<p>Nikmati koneksi internet fiber optic untuk bekerja, belajar, streaming, gaming, dan menjalankan bisnis tanpa hambatan. Pilih paket terbaik dan kami bantu proses pemasangan sampai aktif.</p>
+<div class="hero-actions">
+<a class="button button-light" href="#paket">Lihat paket</a>
+<a class="button button-ghost js-whatsapp" href="#" rel="noopener" target="_blank">Konsultasi via WhatsApp</a>
+</div>
+
+</div>
+</div>
+</section>
+<section class="section" id="tentang">
+<div class="container about-grid">
+<div class="photo-card">
+<div class="photo-media">
+<img alt="Foto Sales Representative GlobalXtreme" class="sales-photo" src="assets/sales-photo.png"/>
+</div>
+<div class="photo-caption">
+<strong class="js-sales-name">Nama Sales Anda</strong>
+<small>Sales Representative GlobalXtreme</small>
+</div>
+</div>
+<div class="about-content">
+<span class="label">Tentang saya</span>
+<h2>Saya Siap Membantu Anda Memilih dan Memasang WiFi yang Tepat</h2>
+<p>Halo, saya Rediawan, Sales Representative GlobalXtreme untuk area Denpasar dan Gianyar. Saya siap membantu kebutuhan internet rumah maupun bisnis, mulai dari memilih paket, mengecek jangkauan jaringan, proses pendaftaran, hingga mendampingi proses pemasangan sampai internet aktif.</p>
+<ul class="simple-list">
+<li>Rekomendasi paket sesuai kebutuhan dan anggaran</li>
+<li>Pengecekan jangkauan jaringan di lokasi Anda</li>
+<li>Bantuan pendaftaran dan pengajuan pemasangan</li>
+</ul>
+<a class="text-link js-whatsapp" href="#" rel="noopener" target="_blank">Konsultasi Gratis via WhatsApp →</a>
+</div>
+</div>
+</section>
+<section class="section section-soft" id="paket">
+<div class="container">
+<div class="section-head">
+<div>
+<span class="label">Our package</span>
+<h2>Pilih paket yang sesuai kebutuhan.</h2>
+</div>
+</div>
+<div class="package-grid">
+<article class="package-card">
+<div class="package-heading">
+<div><span class="package-type lite-color">LITE</span><h3>Home Internet</h3></div>
+<small>Untuk rumah</small>
+</div>
+<p>Internet ekonomis untuk browsing, streaming, gaming, dan aktivitas keluarga.</p>
+<div class="package-options">
+<button class="package-option is-active" data-package="LITE Home Internet" data-price="Rp300.000" data-speed="300 Mbps" type="button">
+<span>300 Mbps</span><strong>Rp300.000<small>/bulan</small></strong>
+</button>
+<button class="package-option" data-package="LITE Home Internet" data-price="Rp500.000" data-speed="500 Mbps" type="button">
+<span>500 Mbps</span><strong>Rp500.000<small>/bulan</small></strong>
+</button>
+</div>
+<p aria-hidden="true" class="package-availability package-availability-placeholder">Tersedia pilihan paket hingga 1 Gbps.</p>
+<button class="button button-full" data-select-card="" type="button">Pilih LITE</button>
+</article>
+<article class="package-card">
+<div class="package-heading">
+<div><span class="package-type lite-color">LITE PLUS</span><h3>Lite Plus</h3></div>
+<small>Dengan IP Public</small>
+</div>
+<p>Untuk rumah premium, CCTV, remote access, atau usaha yang membutuhkan IP Public.</p>
+<div class="package-options">
+<button class="package-option" data-package="LITE PLUS" data-price="Rp700.000" data-speed="300 Mbps" type="button">
+<span>300 Mbps</span><strong>Rp700.000<small>/bulan</small></strong>
+</button>
+<button class="package-option" data-package="LITE PLUS" data-price="Rp1.000.000" data-speed="500 Mbps" type="button">
+<span>500 Mbps</span><strong>Rp1.000.000<small>/bulan</small></strong>
+</button>
+</div>
+<p aria-hidden="true" class="package-availability package-availability-placeholder">Tersedia pilihan paket hingga 1 Gbps.</p>
+<button class="button button-full" data-select-card="" type="button">Pilih LITE PLUS</button>
+</article>
+<article class="package-card">
+<div class="package-heading">
+<div><span class="package-type signature-color">SIGNATURE</span><h3>Business Internet</h3></div>
+<small>Untuk bisnis</small>
+</div>
+<p>Internet bisnis dengan bandwidth guaranteed dan layanan prioritas.</p>
+<div class="package-options">
+<button class="package-option" data-package="SIGNATURE Business" data-price="Rp1.000.000" data-speed="100 Mbps" type="button">
+<span>100 Mbps</span><strong>Rp1.000.000<small>/bulan</small></strong>
+</button>
+<button class="package-option" data-package="SIGNATURE Business" data-price="Rp5.000.000" data-speed="500 Mbps" type="button">
+<span>500 Mbps</span><strong>Rp5.000.000<small>/bulan</small></strong>
+</button>
+</div>
+<p class="package-availability">Tersedia pilihan paket hingga 1 Gbps.</p>
+<button class="button button-full" data-select-card="" type="button">Pilih SIGNATURE</button>
+</article>
+</div>
+<p class="package-disclaimer">Harga per bulan, belum termasuk PPN 11%. Biaya instalasi mulai Rp300.000 dan mengikuti hasil pengecekan lokasi.</p>
+</div>
+</section>
+<section class="section" id="perbandingan">
+<div class="container">
+<div class="section-head compact">
+<div><span class="label">Perbandingan</span><h2>Perbedaan setiap paket.</h2></div>
+</div>
+<div class="comparison-wrap">
+<table class="comparison-table">
+<thead>
+<tr>
+<th>LITE</th>
+<th>LITE PLUS</th>
+<th>SIGNATURE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bandwidth up to</td>
+<td>Bandwidth up to</td>
+<td>Garansi bandwidth 100% melalui koneksi kabel</td>
+</tr>
+<tr>
+<td>Layanan standar</td>
+<td>Layanan prioritas</td>
+<td>Layanan prioritas tinggi</td>
+</tr>
+<tr>
+<td>IP privat</td>
+<td>IP publik statis via DHCP</td>
+<td>IP publik statis via DHCP</td>
+</tr>
+<tr>
+<td>Untuk kebutuhan rumahan seperti browsing, streaming, gaming, dan keluarga.</td>
+<td>Ideal untuk pekerja remote, kreator konten, gamer, dan penggemar teknologi.</td>
+<td>Internet bisnis untuk kantor, hotel, vila, restoran, dan perusahaan.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="section section-soft" id="promo">
+<div class="container">
+<div class="section-head compact promo-head promo-head-stacked">
+<div>
+<span class="label">Promo pasang baru</span>
+<h2>Pilihan Promo Berlangganan</h2>
+</div>
+</div>
+
+<div class="promo-grid promo-grid-top">
+<article class="promo-card">
+<div class="promo-card-top"><span>3 bulan</span></div>
+<div class="promo-card-body"><strong>Gratis router</strong></div>
+</article>
+<article class="promo-card">
+<div class="promo-card-top"><span>6 bulan</span></div>
+<div class="promo-card-body"><strong>Gratis router + diskon 10%</strong></div>
+</article>
+<article class="promo-card">
+<div class="promo-card-top"><span>1 tahun</span></div>
+<div class="promo-card-body"><strong>Gratis router + diskon 20%</strong></div>
+</article>
+</div>
+
+<article class="promo-router-card promo-router-horizontal">
+<div class="promo-router-media">
+<img src="router-hg5013-4g-vsol.png" alt="Router HG5013-4G V-SOL" class="promo-router-image">
+</div>
+<div class="promo-router-content">
+<span class="promo-router-label">Router gratis</span>
+<h3>HG5013-4G V-SOL</h3>
+<p>HG5013-4G V-SOL adalah router Wi-Fi 6 AX3000 dengan performa tinggi untuk internet rumah tangga modern.</p>
+<ul class="promo-router-features">
+<li><strong>Wi-Fi 6 AX3000:</strong> Kecepatan nirkabel super cepat hingga 3 Gbps.</li>
+<li><strong>4 Port Gigabit:</strong> 1 port WAN dan 3 port LAN untuk koneksi kabel maksimal.</li>
+<li><strong>4 Antena Luar:</strong> Jangkauan sinyal luas dan stabil di seluruh ruangan.</li>
+<li><strong>Dual Band:</strong> Berjalan lancar di frekuensi 2.4 GHz dan 5 GHz.</li>
+</ul>
+</div>
+</article>
+</div>
+</section>
+<section class="section process-section">
+<div class="container">
+<div class="section-head compact">
+<div><span class="label">Prosedur berlangganan</span><h2>Bagaimana proses pemasangannya?</h2></div>
+</div>
+<ol class="process-grid subscription-process">
+<li><span>1</span><div><strong>Survei Lokasi</strong><p>Sales akan datang ke lokasi untuk survei penempatan alat dan jalur kabel.</p></div></li>
+<li><span>2</span><div><strong>Registrasi</strong><p>Sales akan mendaftarkan akun pelanggan. Diperlukan kartu identitas dan email aktif pelanggan.</p></div></li>
+<li><span>3</span><div><strong>Pembayaran</strong><p>Setelah registrasi, pelanggan akan dikirimkan invoice untuk melakukan pembayaran.</p></div></li>
+<li><span>4</span><div><strong>Pemasangan</strong><p>3–4 hari setelah pembayaran, teknisi akan datang ke lokasi pelanggan untuk melakukan pemasangan.</p></div></li>
+</ol>
+</div>
+</section>
+<section class="section application-section" id="daftar">
+<div class="container">
+<div class="section-head application-head compact">
+<div>
+<span class="label">Form berlangganan</span>
+<h2>Ajukan pemasangan internet.</h2>
+</div>
+
+</div>
+<form class="application-shell" id="subscription-form" novalidate="">
+<div class="map-panel">
+<div class="map-panel-toolbar">
+<div class="location-actions">
+<button class="location-button" id="use-current-location" type="button">Gunakan lokasi saat ini</button>
+</div>
+</div>
+<div class="map-shell map-shell-split">
+<div class="map-search" role="search">
+<input aria-label="Cari lokasi atau alamat" id="map-search-input" placeholder="Cari lokasi atau alamat" type="text"/>
+<button aria-label="Cari lokasi" class="map-search-button" id="map-search-button" type="button">Cari</button>
+</div>
+<div aria-label="Peta lokasi pemasangan" class="location-map" id="location-map"></div>
+</div>
+
+</div>
+<div class="form-panel">
+<div class="form-panel-top">
+<div>
+<span class="label">Data pelanggan</span>
+<h3>Lengkapi data pemasangan.</h3>
+</div>
+</div>
+<div class="form-grid">
+<label>
+<span>Nama lengkap *</span>
+<input autocomplete="name" name="nama" placeholder="Nama Anda" required="" type="text"/>
+<small class="field-error"></small>
+</label>
+<label>
+<span>Nomor WhatsApp *</span>
+<input autocomplete="tel" inputmode="tel" name="telepon" placeholder="08xxxxxxxxxx" required="" type="tel"/>
+<small class="field-error"></small>
+</label>
+<label class="full-field">
+<span>Alamat pemasangan *</span>
+<textarea autocomplete="street-address" name="alamat" placeholder="Alamat lengkap pemasangan" required="" rows="3"></textarea>
+<small class="field-error"></small>
+</label>
+<label class="full-field">
+<span>Link Google Maps *</span>
+<input id="maps-link" name="maps" placeholder="Link akan terisi setelah lokasi dipilih" required="" type="url"/>
+<small class="field-error"></small>
+<small class="field-hint">Link dapat terisi otomatis dari peta atau ditempel secara manual.</small>
+</label>
+
+<label class="full-field">
+<span>Paket yang diinginkan *</span>
+<select id="form-package-choice" name="paket" required=""></select>
+<small class="field-error"></small>
+</label>
+</div>
+<label class="full-note">
+<span>Catatan tambahan</span>
+<textarea name="catatan" placeholder="Kebutuhan khusus atau waktu terbaik untuk dihubungi" rows="3"></textarea>
+</label>
+<label class="consent">
+<input name="persetujuan" required="" type="checkbox"/>
+<span>Saya menyetujui data ini digunakan untuk konsultasi, pengecekan jaringan, dan pengajuan pemasangan.</span>
+</label>
+<small class="consent-error field-error"></small>
+<button class="button button-full submit-button" type="submit">Kirim pengajuan via WhatsApp</button>
+
+</div>
+</form>
+</div>
+</section>
+<section class="section section-soft" id="faq">
+<div class="container faq-layout">
+<div>
+<span class="label">FAQ</span>
+<h2>Pertanyaan umum.</h2>
+
+</div>
+<div class="faq-list">
+<details open=""><summary>Apakah semua paket unlimited tanpa FUP?</summary><p>Ya, paket pada brosur menawarkan unlimited data. Ketentuan layanan mengikuti kebijakan GlobalXtreme.</p></details>
+<details><summary>Apa perbedaan LITE, LITE PLUS, dan SIGNATURE?</summary><p>LITE untuk rumah dengan bandwidth up to. LITE PLUS menambahkan Static Public IP via DHCP. SIGNATURE untuk bisnis dengan bandwidth guaranteed dan priority service.</p></details>
+<details><summary>Apakah harga sudah termasuk PPN?</summary><p>Belum. Harga belum termasuk PPN 11%. Biaya instalasi mulai Rp300.000.</p></details>
+<details><summary>Bagaimana cara mengecek jaringan?</summary><p>Isi alamat pemasangan dan kirim link lokasi Google Maps melalui formulir. Sales akan membantu pengecekan area.</p></details>
+</div>
+</div>
+</section>
+<section class="closing-cta">
+<div class="container closing-inner">
+<div><h2>Belum yakin memilih paket?</h2><p>Kirim kebutuhan dan lokasi Anda untuk mendapatkan rekomendasi awal.</p></div>
+<a class="button button-light js-whatsapp" href="#" rel="noopener" target="_blank">Chat WhatsApp</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<a class="brand brand-footer" href="#top"><span class="brand-name">Global<span>Xtreme</span></span><small>Sales Representative</small></a>
+<p>Website promosi dan pengajuan pemasangan baru GlobalXtreme.</p>
+</div>
+<div><strong>Kontak</strong><a class="js-sales-phone js-whatsapp" href="#" rel="noopener" target="_blank">0877-3334-0006</a><span class="js-service-area">Area layanan GlobalXtreme</span></div>
+<div><strong>Catatan</strong><p>Harga, promo, biaya instalasi, dan ketersediaan layanan mengikuti syarat serta hasil pengecekan lokasi.</p></div>
+</div>
+<div class="container footer-bottom">© <span id="year"></span> GlobalXtreme Sales Representative</div>
+</footer>
+<a aria-label="Chat sales melalui WhatsApp" class="floating-whatsapp js-whatsapp" href="#" rel="noopener" target="_blank">
+<svg aria-hidden="true" focusable="false" viewbox="0 0 32 32">
+<path d="M16.04 3.2A12.76 12.76 0 0 0 5.2 22.67L3.5 28.8l6.29-1.65a12.75 12.75 0 1 0 6.25-23.95Zm0 2.15a10.6 10.6 0 0 1 9.18 15.9 10.58 10.58 0 0 1-14.83 3.86l-.45-.27-3.73.98 1-3.63-.3-.47A10.61 10.61 0 0 1 16.04 5.35Zm-5.1 4.7c-.25 0-.66.1-1 .47-.35.38-1.33 1.3-1.33 3.17 0 1.87 1.36 3.67 1.55 3.92.19.25 2.67 4.07 6.47 5.7.9.39 1.61.62 2.16.8.91.29 1.73.25 2.38.15.73-.11 2.24-.92 2.56-1.8.31-.88.31-1.64.22-1.8-.09-.16-.35-.25-.73-.44-.38-.19-2.24-1.1-2.59-1.23-.35-.13-.6-.19-.85.19-.25.38-.98 1.23-1.2 1.48-.22.25-.44.28-.82.09-.38-.19-1.6-.59-3.05-1.88a11.44 11.44 0 0 1-2.11-2.63c-.22-.38-.02-.58.17-.77.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.1-.19-.85-2.06-1.17-2.82-.3-.74-.62-.64-.85-.65h-.72Z" fill="currentColor"></path>
+</svg>
+<span class="floating-whatsapp-label">WhatsApp</span>
+</a>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+</body>
+</html>
